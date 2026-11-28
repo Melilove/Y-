@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#141B2E">
+<title>Instala Yū · melitalove</title>
+<meta name="description" content="Pasos fáciles para instalar Yū en tu celular. Creado por melitalove.">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+:root{
+  --kon:#141B2E; --sumi:#1A1A1F; --shu:#B83A22; --kin:#C9A85A; --kinari:#F2ECDD;
+  --quiet:#C3C8D6; --line:#3A4766; --brown:#6B5420;
+  --mincho:'Shippori Mincho', 'Hiragino Mincho ProN', serif;
+  --gothic:'Zen Kaku Gothic New', system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:#0C111E}
+body{font-family:var(--gothic);color:var(--kinari);line-height:1.55}
+.page{max-width:460px;margin:0 auto;min-height:100vh;background:var(--kon);padding:0 0 32px;position:relative;overflow:hidden}
+.hero{position:relative;text-align:center;padding:36px 20px 8px}
+.moon{position:absolute;right:26px;top:26px}
+.icon{width:96px;height:96px;border-radius:22px;display:block;margin:0 auto 16px;box-shadow:0 0 0 1px var(--line)}
+h1{margin:0;font-family:var(--mincho);font-size:30px;line-height:1.25}
+h1 b{color:var(--kin)}
+.lead{margin:10px 0 0;color:var(--quiet);font-size:15px}
+.open{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;margin:22px 20px 0;border-radius:26px;background:var(--shu);color:#fff;font-weight:700;font-size:17px;text-decoration:none}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:28px 20px 0}
+.tab{min-height:48px;border-radius:24px;border:1px solid var(--kin);background:transparent;color:var(--kinari);font:inherit;font-size:15px;font-weight:500;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--kin);color:var(--sumi);font-weight:700}
+.panel{margin:16px 20px 0}
+.panel[hidden]{display:none}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start;background:var(--kinari);color:var(--sumi);border-radius:4px;padding:16px}
+.steps li::before{content:counter(s);width:40px;height:40px;border-radius:4px;background:var(--shu);color:#fff;font-family:var(--mincho);font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center;transform:rotate(-3deg)}
+.steps b{display:block;font-family:var(--mincho);font-size:18px;margin-bottom:2px}
+.steps span{font-size:15px}
+.key{display:inline-block;min-width:28px;padding:0 6px;border:1px solid #A39C88;border-radius:4px;background:#FBF8F1;text-align:center;font-weight:700}
+.tip{margin:16px 20px 0;padding:14px 16px;border:1px dashed var(--kin);border-radius:4px;font-size:14px;color:var(--quiet)}
+.tip b{color:var(--kinari)}
+.what{margin:28px 20px 0}
+.what h2{margin:0 0 10px;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--kin);font-weight:500}
+.what ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.what li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:10px;align-items:center;font-size:15px}
+.what li span{font-family:var(--mincho);font-size:26px;font-weight:700;color:var(--kin);text-align:center}
+.sign{margin-top:32px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.sign .row{display:flex;align-items:center;gap:10px}
+.hanko{width:40px;height:40px;border-radius:4px;background:var(--shu);display:flex;align-items:center;justify-content:center;transform:rotate(-3deg);font-family:var(--mincho);font-size:11px;font-weight:700;line-height:1.05;color:#fff;text-align:center}
+.slogan{font-family:var(--mincho);font-size:15px;color:var(--kin)}
+</style>
+</head>
+<body>
+<main class="page">
+  <svg class="moon" width="40" height="40" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="14" fill="#C9A85A"></circle><rect x="0" y="19" width="34" height="5" rx="2.5" fill="#141B2E" opacity="0.55"></rect></svg>
+
+  <section class="hero">
+    <img class="icon" src="icon-192.png" alt="Ícono de Yū: sello rojo con el kanji 優">
+    <h1>Instala <b>Yū · 優</b><br>en tu celular</h1>
+    <p class="lead">Una app para conocer la cultura japonesa a través de sus kanji. Se instala en un minuto y funciona sin internet.</p>
+  </section>
+
+  <a class="open" href="./">Abrir Yū</a>
+
+  <div class="tabs" role="tablist" aria-label="Tipo de celular">
+    <button class="tab" role="tab" id="t-android" aria-controls="p-android" aria-selected="true">Android</button>
+    <button class="tab" role="tab" id="t-iphone" aria-controls="p-iphone" aria-selected="false">iPhone</button>
+  </div>
+
+  <section class="panel" id="p-android" role="tabpanel" aria-labelledby="t-android">
+    <ol class="steps">
+      <li><div><b>Ábrela en Chrome</b><span>Si estás dentro de WhatsApp, toca <span class="key">⋮</span> arriba a la derecha y elige <b style="display:inline;font-size:15px">Abrir en Chrome</b>.</span></div></li>
+      <li><div><b>Toca “Abrir Yū”</b><span>Es el botón rojo de esta página. Espera unos segundos a que cargue.</span></div></li>
+      <li><div><b>Instala la app</b><span>Toca <span class="key">⋮</span> y elige <b style="display:inline;font-size:15px">Instalar app</b>. Si aparece un aviso abajo que dice “Instalar Yū”, también sirve.</span></div></li>
+      <li><div><b>¡Lista!</b><span>Busca el sello rojo de Yū entre tus apps y ábrela desde ahí.</span></div></li>
+    </ol>
+  </section>
+
+  <section class="panel" id="p-iphone" role="tabpanel" aria-labelledby="t-iphone" hidden>
+    <ol class="steps">
+      <li><div><b>Ábrela en Safari</b><span>Si estás dentro de WhatsApp, toca el ícono de brújula o “Abrir en Safari”.</span></div></li>
+      <li><div><b>Toca “Abrir Yū”</b><span>Es el botón rojo de esta página. Espera unos segundos a que cargue.</span></div></li>
+      <li><div><b>Agrégala al inicio</b><span>Toca el botón <b style="display:inline;font-size:15px">Compartir</b> (el cuadrado con una flecha hacia arriba) y elige <b style="display:inline;font-size:15px">Agregar a pantalla de inicio</b>.</span></div></li>
+      <li><div><b>¡Lista!</b><span>Toca “Agregar” arriba a la derecha y abre Yū desde tu pantalla de inicio.</span></div></li>
+    </ol>
+  </section>
+
+  <p class="tip"><b>Para oír la pronunciación:</b> Yū usa la voz de tu celular. En Android, busca “Texto a voz” en Ajustes y descarga la voz en japonés de Google.</p>
+
+  <section class="what">
+    <h2>Qué encontrarás</h2>
+    <ul>
+      <li><span lang="ja">間</span>Un kanji al día, con su historia y una pregunta para reflexionar</li>
+      <li><span lang="ja">書</span>Shodō: escribe kanji con el dedo y aprende el orden de los trazos</li>
+      <li><span lang="ja">組</span>Construir: une piezas y descubre kanji nuevos</li>
+      <li><span lang="ja">名</span>Mi kanji: busca el kanji de la palabra que te representa</li>
+    </ul>
+  </section>
+
+  <footer class="sign">
+    <div class="row"><div class="hanko" aria-hidden="true">meli<br>talove</div><span style="font-size:14px">Creado por <b>melitalove</b></span></div>
+    <span class="slogan">Sabiduría antigua para tu presente</span>
+  </footer>
+</main>
+<script>
+(function(){
+  var tabs=[document.getElementById('t-android'),document.getElementById('t-iphone')];
+  function show(i){
+    tabs.forEach(function(t,j){
+      t.setAttribute('aria-selected', i===j ? 'true':'false');
+      document.getElementById(t.getAttribute('aria-controls')).hidden = i!==j;
+    });
+  }
+  tabs.forEach(function(t,i){ t.addEventListener('click',function(){ show(i); }); });
+  if(/iPhone|iPad|iPod/i.test(navigator.userAgent)) show(1);
+})();
+</script>
+</body>
+</html>
